@@ -1,0 +1,14 @@
+{
+  "name": "stellarflow-crm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx vercel dev",
+    "start": "npx vercel dev",
+    "check": "node --check app.js && node --check api/data.mjs && node --check api/records.mjs && node --check api/_db.mjs"
+  },
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}
